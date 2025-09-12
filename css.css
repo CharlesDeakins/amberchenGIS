@@ -67,6 +67,10 @@ header{
 footer{
     background-color: rgb(36, 36, 36);
     height: 15vh;
+
+    display: flex;
+    flex-direction: row;  
+
 }
 
 h1{
@@ -96,6 +100,7 @@ a{
 }
 
 
+
 /*section titles*/
 h2{
     font-family: 'Oswald', sans-serif;
@@ -121,7 +126,30 @@ h3{
     margin-right: 20px;
     margin-top: 0px;
     margin-bottom: 10px;
+}
 
+.h3link{
+    font-family: 'Oswald', sans-serif;
+    font-weight: 600;
+    color: #565656;
+    font-size: 17px;
+
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-top: 0px;
+    margin-bottom: 10px;
+}
+
+h4{
+    font-family: 'Oswald', sans-serif;
+    font-weight: 500;
+    color: #737373;
+    font-size: 17px;
+
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-top: 0px;
+    margin-bottom: 10px;
 }
 
 hr {
@@ -160,7 +188,6 @@ hr {
 
     width: auto;
     height: 80vh;
-
 }
 
 .mapinfo{
@@ -186,7 +213,6 @@ hr {
     margin-left: 20px;
 
     margin-bottom: 20px;
-
 }
 
 
@@ -207,8 +233,42 @@ hr {
 
     padding-left: 20px;
     padding-right: 20px;
+}
 
-    
+
+/*VIEWER*/
+
+.back_btn{
+    font-family: 'Oswald', sans-serif;
+    font-weight: 500;
+    color: #737373;
+    font-size: 40px;
+
+    margin-left: 20px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
 
 }
 
+.view{
+    background-color: black;
+
+    width: 100vw;
+    height: 90vh;
+}
+
+.back{
+    background-color: black;
+
+    width: 100vw;
+    height: 10vh; 
+
+    display: flex;
+    align-items:center;
+}
+
+.stat_map_view{
+    width: 100vw;
+    height: auto;
+}
