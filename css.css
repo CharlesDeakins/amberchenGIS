@@ -279,7 +279,7 @@ hr {
 
 /*MOBILE UPDATAES*/
 
-@media (max-width: 768px) {
+@media (orientation: portrait) {
 
     .left{
         display: flex;
