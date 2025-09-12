@@ -281,6 +281,10 @@ hr {
 
 @media (orientation: portrait) {
 
+    footer{
+        height: 50vh;
+    }
+
     .left{
         display: flex;
         justify-content: flex-start; 
@@ -304,9 +308,7 @@ hr {
         display: none;
     }
 
-    footer{
-        height: 50vh;
-    }
+
 
     .photo_prof{
         display: none;
