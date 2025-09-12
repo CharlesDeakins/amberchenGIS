@@ -272,3 +272,67 @@ hr {
     width: 100vw;
     height: auto;
 }
+
+.interact_wrapper{
+    margin: 0;
+}
+
+/*MOBILE UPDATAES*/
+
+@media (max-width: 768px) {
+
+    .left{
+        display: flex;
+        justify-content: flex-start; 
+        align-items: flex-start;  
+
+        flex-direction: column;
+
+        height: 100px; 
+        width: 50vw;
+    }
+
+    a{
+        margin-left: 20px;
+    }
+
+    .stat_map{
+        display: none;
+    }
+
+    .right{
+        display: none;
+    }
+
+    footer{
+        height: 35vh;
+    }
+
+    .photo_prof{
+        display: none;
+    }
+
+    header{
+        height: 35vh;
+        justify-content: flex-start; 
+        align-items: flex-start;
+    }
+
+    .mapinfo{
+        width: 100vw;
+    }
+
+    .map{
+        margin-left: 0px;
+    }
+
+    .bio{
+        margin-left: 0px;
+    }
+
+    .interact_wrapper{
+        display: none;
+    }
+
+
+}
